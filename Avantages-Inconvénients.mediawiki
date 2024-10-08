@@ -1,12 +1,10 @@
+Décentralisation : Les cryptomonnaies fonctionnent sur des réseaux sans autorité centrale, donc les gouvernements ou les banques ont moins de contrôle.
 
+Sécurité : Les transactions sont super sécurisées grâce à des codes spéciaux (cryptographie) et à la technologie blockchain, ce qui rend la fraude très difficile.
 
-    Décentralisation : Les cryptomonnaies fonctionnent sur des réseaux sans autorité centrale, donc les gouvernements ou les banques ont moins de contrôle.
+Transparence : Tout le monde peut voir les transactions sur la blockchain, ce qui rend tout plus clair et honnête.
 
-    Sécurité : Les transactions sont super sécurisées grâce à des codes spéciaux (cryptographie) et à la technologie blockchain, ce qui rend la fraude très difficile.
-
-    Transparence : Tout le monde peut voir les transactions sur la blockchain, ce qui rend tout plus clair et honnête.
-
-    Accès mondial : Tu peux utiliser les cryptomonnaies partout dans le monde pour envoyer de l’argent rapidement et sans payer beaucoup de frais.
+Accès mondial : Tu peux utiliser les cryptomonnaies partout dans le monde pour envoyer de l’argent rapidement et sans payer beaucoup de frais.
 
 
 Volatilité : Les cryptomonnaies, surtout le Bitcoin, ont des prix qui changent beaucoup et vite. Du coup, les utiliser pour garder de la valeur peut être risqué.
