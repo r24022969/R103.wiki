@@ -1,3 +1,5 @@
 
 
 Les cryptomonnaies sont apparues en 2008, quand une personne (ou un groupe) utilisant le pseudonyme Satoshi Nakamoto a publié un document expliquant comment fonctionne le Bitcoin. En 2009, le réseau Bitcoin a été lancé, et c’est devenu la première cryptomonnaie qui marchait vraiment. L'idée de base de Satoshi Nakamoto était de créer un système où on peut faire des paiements directement entre deux personnes, sans passer par une banque ou une autre organisation. Depuis, les cryptomonnaies ont beaucoup changé. En 2015, Ethereum a lancé une nouvelle idée : les "smart contracts" (ou contrats intelligents), qui permettent de faire automatiquement des accords selon certaines conditions. Grâce à ça, les blockchains ne servent plus seulement à payer, mais peuvent aussi héberger des applications décentralisées (qu’on appelle dApps).
+
+<img src="https://bitcoinist.com/wp-content/uploads/2024/02/Bitcoin_2a040d.jpeg" />
