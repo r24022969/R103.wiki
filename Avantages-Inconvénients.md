@@ -1,6 +1,4 @@
-Avantages
 
-Voici une version plus simple pour une ado :
 
     Décentralisation : Les cryptomonnaies fonctionnent sur des réseaux sans autorité centrale, donc les gouvernements ou les banques ont moins de contrôle.
 
@@ -10,7 +8,6 @@ Voici une version plus simple pour une ado :
 
     Accès mondial : Tu peux utiliser les cryptomonnaies partout dans le monde pour envoyer de l’argent rapidement et sans payer beaucoup de frais.
 
-Inconvénients
 
 Volatilité : Les cryptomonnaies, surtout le Bitcoin, ont des prix qui changent beaucoup et vite. Du coup, les utiliser pour garder de la valeur peut être risqué.
 
