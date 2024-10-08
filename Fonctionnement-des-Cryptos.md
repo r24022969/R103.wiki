@@ -1,3 +1,3 @@
-Fonctionnement des Cryptos :
+
 
 Les cryptomonnaies utilisent une technologie appelée "blockchain". C'est comme un gros carnet de notes en ligne que tout le monde peut voir, et où chaque transaction est écrite de manière permanente. Chaque transaction est enregistrée dans un "bloc", qui est ensuite ajouté à une longue chaîne, un peu comme un collier de perles. Cela permet de rendre les transactions transparentes et sécurisées. Pour utiliser des cryptomonnaies, les gens ont des "portefeuilles numériques", qui peuvent être des applis ou des objets. Ces portefeuilles ont deux clés : une clé publique pour recevoir de l'argent et une clé privée pour envoyer de l'argent. Il faut absolument garder la clé privée en sécurité, parce que si tu la perds, tu perds tout ton argent.
