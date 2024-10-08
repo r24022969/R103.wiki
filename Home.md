@@ -22,13 +22,13 @@ Il existe plein de cryptomonnaies, et chacune a ses propres particularités. Voi
 
  
 
-- **Bitcoin (BTC)** : C'est la première et la plus célèbre des cryptomonnaies. Créée en 2009, elle est souvent utilisée pour stocker de la valeur ou pour faire des paiements internationaux. 
+- Bitcoin (BTC) : C'est la première et la plus célèbre des cryptomonnaies. Créée en 2009, elle est souvent utilisée pour stocker de la valeur ou pour faire des paiements internationaux. 
 
-- **Ethereum (ETH)** : C'est une plateforme où on peut créer des "smart contracts", qui sont des programmes qui s'exécutent automatiquement sans risque de fraude ni besoin d'intermédiaires. 
+- Ethereum (ETH) : C'est une plateforme où on peut créer des "smart contracts", qui sont des programmes qui s'exécutent automatiquement sans risque de fraude ni besoin d'intermédiaires. 
 
-- **Ripple (XRP)** : Conçue pour améliorer les paiements internationaux, Ripple est rapide et coûte moins cher en frais de transaction. 
+- Ripple (XRP) : Conçue pour améliorer les paiements internationaux, Ripple est rapide et coûte moins cher en frais de transaction. 
 
-- **Litecoin (LTC)** : Lancée en 2011, c'est une version plus rapide et moins coûteuse du Bitcoin. 
+- Litecoin (LTC): Lancée en 2011, c'est une version plus rapide et moins coûteuse du Bitcoin. 
 
  
 
@@ -40,13 +40,13 @@ Voici une version plus simple pour une ado :
 
  
 
-- **Décentralisation** : Les cryptomonnaies fonctionnent sur des réseaux sans autorité centrale, donc les gouvernements ou les banques ont moins de contrôle. 
+- Décentralisation : Les cryptomonnaies fonctionnent sur des réseaux sans autorité centrale, donc les gouvernements ou les banques ont moins de contrôle. 
 
-- **Sécurité** : Les transactions sont super sécurisées grâce à des codes spéciaux (cryptographie) et à la technologie blockchain, ce qui rend la fraude très difficile. 
+- Sécurité : Les transactions sont super sécurisées grâce à des codes spéciaux (cryptographie) et à la technologie blockchain, ce qui rend la fraude très difficile. 
 
-- **Transparence** : Tout le monde peut voir les transactions sur la blockchain, ce qui rend tout plus clair et honnête. 
+- Transparence : Tout le monde peut voir les transactions sur la blockchain, ce qui rend tout plus clair et honnête. 
 
-- **Accès mondial** : Tu peux utiliser les cryptomonnaies partout dans le monde pour envoyer de l’argent rapidement et sans payer beaucoup de frais. 
+- Accès mondial : Tu peux utiliser les cryptomonnaies partout dans le monde pour envoyer de l’argent rapidement et sans payer beaucoup de frais. 
 
  
 
@@ -54,15 +54,15 @@ Inconvénients
 
  
 
-**Volatilité** : Les cryptomonnaies, surtout le Bitcoin, ont des prix qui changent beaucoup et vite. Du coup, les utiliser pour garder de la valeur peut être risqué. 
+Volatilité : Les cryptomonnaies, surtout le Bitcoin, ont des prix qui changent beaucoup et vite. Du coup, les utiliser pour garder de la valeur peut être risqué. 
 
  
 
-**Régulation incertaine** : Dans plein de pays, les règles autour des cryptomonnaies ne sont pas encore bien définies, ce qui peut créer des doutes pour ceux qui veulent investir ou les utiliser. 
+Régulation incertaine : Dans plein de pays, les règles autour des cryptomonnaies ne sont pas encore bien définies, ce qui peut créer des doutes pour ceux qui veulent investir ou les utiliser. 
 
  
 
-**Sécurité des portefeuilles** : Même si la technologie de la blockchain est super sécurisée, les portefeuilles dépendent de la clé privée. Si tu perds ta clé privée, tu perds l'accès à tes cryptos. 
+Sécurité des portefeuilles : Même si la technologie de la blockchain est super sécurisée, les portefeuilles dépendent de la clé privée. Si tu perds ta clé privée, tu perds l'accès à tes cryptos. 
 
  
 
