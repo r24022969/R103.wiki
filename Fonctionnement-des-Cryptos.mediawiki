@@ -5,15 +5,16 @@ Les cryptomonnaies utilisent la technologie de la ‘blockchain’. C’est esse
 
 Fonctionnement cryptos
 
-Les cryptomonnaies sont des monnaies numériques qui utilisent la cryptographie pour sécuriser et vérifier les transactions, et elles sont basées sur la technologie de la blockchain. Contrairement aux monnaies traditionnelles, les cryptomonnaies ne sont pas émises par une banque centrale ni régulées par une autorité gouvernementale, ce qui les rend décentralisées.
-Fonctionnement de la blockchain
-La blockchain, qui est à la base des cryptomonnaies, est un grand livre numérique décentralisé et immuable. Lorsqu'une transaction est effectuée, elle est regroupée avec d'autres dans un "bloc". Ce bloc est ensuite ajouté à une chaîne de blocs, formant ainsi une blockchain. Chaque transaction est validée par un réseau d'ordinateurs (appelés "nœuds") avant d'être enregistrée, ce qui assure la transparence et la sécurité des échanges.
+Des cryptomonnaies, des devises numériques qui utilisent la cryptographie pour authentifier et sécuriser les transactions à l’aide de la technologie de la blockchain. Contrairement aux devises traditionnelles, les cryptomonnaies ne sont pas émises par une banque centrale ni réglementées par un gouvernement ou une agence d’État, elles sont, par conséquent, décentralisées. En fonctionnement La blockchain est le pignon maître des cryptomonnaies; elle est une sorte de grand livre numérique immuable et décentralisé. Lorsqu’une personne effectue une transaction, elle est placée dans un groupe, connu sous le nom de “bloc”. Une fois que le bloc a été créé, il est ajouté à une chaîne de blocs et devient une blockchain. Les transactions sont préalablement validées par un réseau d’ordinateurs, des “nœuds”, avant leur inscription, en garantissant autour du processus une haute visibilité et sécurité.
+ 
 Processus de minage
-Le minage est le processus qui permet de valider les transactions et de créer de nouvelles unités de cryptomonnaies. Les mineurs utilisent des ordinateurs puissants pour résoudre des équations mathématiques complexes, et en échange de leur travail, ils sont récompensés avec des cryptomonnaies. Ce mécanisme garantit l'intégrité du réseau en empêchant les fraudes et en rendant les transactions irréversibles 
-(Kaspersky)(website).
+
+Processus de minage Le minage est le processus de validation des transactions et de production de nouvelles unités de cryptomonnaies. Les mineurs emploient des ordinateurs puissants pour résoudre des équations mathématiques complexes, et en échange de leur travail, ils reçoivent de la cryptomonnaie. De cette manière, la redondance intégrale du réseau est garantie, et des fraudes sont ainsi prévenues tout en rendant les transactions irréversibles. (Kaspersky)(website)
+
 Sécurité des transactions
-Chaque transaction est sécurisée par une clé publique (pour recevoir des paiements) et une clé privée (pour signer les paiements). Si cette clé privée est compromise, l'accès aux fonds est perdu, ce qui souligne l'importance de la sécurisation des portefeuilles numériques. La cryptographie rend très difficile la falsification des transactions ou l’accès illégitime aux fonds
-(Coin Academy)(Blockchain France).
+
+Et chaque transaction est sécurisée par une clé publique, utilisée pour recevoir des paiements, et une clé privée, utilisée pour signer ou effectuer une transaction. Si un fraudeur réussit à voler sa clé privée, il peut transférer tous ses avoirs dans son adresse de bitcoin contrôlée, il est donc crucial de protéger votre portefeuille numérique Blockchain France et protège nos utilisateurs de cette façon: la cryptographie les rend pratiquement insondables. Cela peut être une copie d’une transaction, changer le destinataire de votre paiement, bloquer vos propres dépenses. 
+
 Avantages et défis
-Les cryptomonnaies permettent des transactions rapides, peu coûteuses et accessibles à travers le monde, sans intermédiaires comme les banques. Cependant, elles sont également associées à des risques tels que leur volatilité, l'usage potentiel pour des activités illégales, et l'impact environnemental lié au minage intensif en énergie(website).
-Pour plus d'informations, vous pouvez consulter des ressources sur des sites spécialisés en cryptomonnaies et en blockchain, comme Coin Academy ou Blockchain France.
+
+En outre, les cryptomonnaies permettent des transactions rapides et peu coûteuses dans le monde entier sans l’intermédiation des banques. D’autre part, cependant, elles sont associées à des risques tels que le volatilité des cours, l’utilisation potentielle à des fins illégales et l’impact négatif sur l’environnement dû au minage lorsque du matériel oblige électronique consommateur pour fournir de l’électricité.. Pour de plus amples informations, vous pouvez consulter des articles spéciaux sur le sujet, tels que Coin Academy ou Blockchain France.
