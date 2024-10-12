@@ -3,10 +3,12 @@
 ;Présentation des cryptomonnaies
 ::1. Histoire
 :::2. 
-:::3. 
+::::3. 
 ;Fonctionnement des Cryptos
-::1.Processus de minage
-:::2.
+::1. Processus de minage
+:::2. Sécurité des transactions
+::::3.
+::
 ;Types de Crypto
 ::1.
 :::2.
