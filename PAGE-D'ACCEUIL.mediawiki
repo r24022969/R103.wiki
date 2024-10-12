@@ -14,7 +14,7 @@
 :::2.Altcoins
 ::::3.Les stablecoins
 :::::4.Cryptomonnaies d’infrastructure
-::::::5.
+::::::5.Cryptomonnaies financières (DeFi)
 :::::::6.
 ;Utilisation de la crypto
 ::1.
