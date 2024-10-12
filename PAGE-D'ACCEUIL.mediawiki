@@ -7,15 +7,15 @@
 ;Fonctionnement des Cryptos
 ::1. Processus de minage
 :::2. Sécurité des transactions
-::::3.Avantages et défis
+::::3. Avantages et défis
 ::
 ;Types de Crypto
-::1.Cryptomonnaies de paiement
-:::2.Altcoins
-::::3.Les stablecoins
-:::::4.Cryptomonnaies d’infrastructure
-::::::5.Cryptomonnaies financières (DeFi)
-:::::::6.Tokens non fongibles (NFTs)
+::1. Cryptomonnaies de paiement
+:::2. Altcoins
+::::3. Les stablecoins
+:::::4. Cryptomonnaies d’infrastructure
+::::::5. Cryptomonnaies financières (DeFi)
+:::::::6. Tokens non fongibles (NFTs)
 ;Utilisation de la crypto
 ::1.
 :::2.
