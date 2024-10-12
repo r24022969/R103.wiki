@@ -1,3 +1,19 @@
 
 
 Les cryptomonnaies utilisent une technologie appelée "blockchain". C'est comme un gros carnet de notes en ligne que tout le monde peut voir, et où chaque transaction est écrite de manière permanente. Chaque transaction est enregistrée dans un "bloc", qui est ensuite ajouté à une longue chaîne, un peu comme un collier de perles. Cela permet de rendre les transactions transparentes et sécurisées. Pour utiliser des cryptomonnaies, les gens ont des "portefeuilles numériques", qui peuvent être des applis ou des objets. Ces portefeuilles ont deux clés : une clé publique pour recevoir de l'argent et une clé privée pour envoyer de l'argent. Il faut absolument garder la clé privée en sécurité, parce que si tu la perds, tu perds tout ton argent.
+
+
+Fonctionnement cryptos
+
+Les cryptomonnaies sont des monnaies numériques qui utilisent la cryptographie pour sécuriser et vérifier les transactions, et elles sont basées sur la technologie de la blockchain. Contrairement aux monnaies traditionnelles, les cryptomonnaies ne sont pas émises par une banque centrale ni régulées par une autorité gouvernementale, ce qui les rend décentralisées.
+Fonctionnement de la blockchain
+La blockchain, qui est à la base des cryptomonnaies, est un grand livre numérique décentralisé et immuable. Lorsqu'une transaction est effectuée, elle est regroupée avec d'autres dans un "bloc". Ce bloc est ensuite ajouté à une chaîne de blocs, formant ainsi une blockchain. Chaque transaction est validée par un réseau d'ordinateurs (appelés "nœuds") avant d'être enregistrée, ce qui assure la transparence et la sécurité des échanges.
+Processus de minage
+Le minage est le processus qui permet de valider les transactions et de créer de nouvelles unités de cryptomonnaies. Les mineurs utilisent des ordinateurs puissants pour résoudre des équations mathématiques complexes, et en échange de leur travail, ils sont récompensés avec des cryptomonnaies. Ce mécanisme garantit l'intégrité du réseau en empêchant les fraudes et en rendant les transactions irréversibles 
+(Kaspersky)(website).
+Sécurité des transactions
+Chaque transaction est sécurisée par une clé publique (pour recevoir des paiements) et une clé privée (pour signer les paiements). Si cette clé privée est compromise, l'accès aux fonds est perdu, ce qui souligne l'importance de la sécurisation des portefeuilles numériques. La cryptographie rend très difficile la falsification des transactions ou l’accès illégitime aux fonds
+(Coin Academy)(Blockchain France).
+Avantages et défis
+Les cryptomonnaies permettent des transactions rapides, peu coûteuses et accessibles à travers le monde, sans intermédiaires comme les banques. Cependant, elles sont également associées à des risques tels que leur volatilité, l'usage potentiel pour des activités illégales, et l'impact environnemental lié au minage intensif en énergie(website).
+Pour plus d'informations, vous pouvez consulter des ressources sur des sites spécialisés en cryptomonnaies et en blockchain, comme Coin Academy ou Blockchain France.
