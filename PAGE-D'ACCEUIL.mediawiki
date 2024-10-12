@@ -7,7 +7,7 @@
 ;Fonctionnement des Cryptos
 ::1. Processus de minage
 :::2. Sécurité des transactions
-::::3.
+::::3.Avantages et défis
 ::
 ;Types de Crypto
 ::1.
