@@ -12,7 +12,7 @@
 ;Types de Crypto
 ::1.Cryptomonnaies de paiement
 :::2.Altcoins
-::::3.
+::::3.Les stablecoins
 :::::4.
 ::::::5.
 :::::::6.
