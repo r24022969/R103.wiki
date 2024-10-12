@@ -15,7 +15,7 @@
 ::::3.Les stablecoins
 :::::4.Cryptomonnaies d’infrastructure
 ::::::5.Cryptomonnaies financières (DeFi)
-:::::::6.
+:::::::6.Tokens non fongibles (NFTs)
 ;Utilisation de la crypto
 ::1.
 :::2.
