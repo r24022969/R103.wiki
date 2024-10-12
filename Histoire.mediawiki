@@ -1,8 +1,4 @@
-
-
-Les cryptomonnaies sont apparues en 2008, quand une personne (ou un groupe) utilisant le pseudonyme Satoshi Nakamoto a publié un document expliquant comment fonctionne le Bitcoin. En 2009, le réseau Bitcoin a été lancé, et c’est devenu la première cryptomonnaie qui marchait vraiment. L'idée de base de Satoshi Nakamoto était de créer un système où on peut faire des paiements directement entre deux personnes, sans passer par une banque ou une autre organisation. Depuis, les cryptomonnaies ont beaucoup changé. En 2015, Ethereum a lancé une nouvelle idée : les "smart contracts" (ou contrats intelligents), qui permettent de faire automatiquement des accords selon certaines conditions. Grâce à ça, les blockchains ne servent plus seulement à payer, mais peuvent aussi héberger des applications décentralisées (qu’on appelle dApps).
-
-Histoire
+=== Histoire ===
 L'histoire des cryptomonnaies commence en 2009 avec l'introduction du Bitcoin, créé par une personne ou un groupe sous le pseudonyme de Satoshi Nakamoto. Ce projet visait à créer une monnaie numérique décentralisée, sans besoin d'intermédiaire comme une banque centrale. Le premier bloc de la blockchain Bitcoin, connu sous le nom de "bloc Genesis", a marqué le début de cette nouvelle ère. Le Bitcoin est resté la principale cryptomonnaie pendant plusieurs années, atteignant même la parité avec le dollar en 2011 (Ledger)(Wikipédia, l'encyclopédie libre).
 
 En 2010, la première transaction commerciale utilisant le Bitcoin a eu lieu lorsqu'un programmeur a acheté deux pizzas pour 10 000 BTC, marquant un tournant symbolique dans l'usage des cryptos dans la vie réelle. La même année, les premières plateformes d'échange de cryptomonnaies, comme Bitcoinmarket.com et Mt. Gox, ont vu le jour, facilitant les échanges entre particuliers (Ledger).
