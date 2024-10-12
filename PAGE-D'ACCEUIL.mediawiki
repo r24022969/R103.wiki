@@ -2,8 +2,8 @@
 === Histoire ===
 ;Présentation des cryptomonnaies
 ::1. Histoire
-:::2. 
-::::3. 
+:::2. Dates 
+::::3. Evolution
 ;Fonctionnement des Cryptos
 ::1. Processus de minage
 :::2. Sécurité des transactions
