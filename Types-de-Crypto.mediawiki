@@ -9,3 +9,27 @@ Il existe plein de cryptomonnaies, et chacune a ses propres particularités. Voi
     Ripple (XRP) : Conçue pour améliorer les paiements internationaux, Ripple est rapide et coûte moins cher en frais de transaction.
 
   Litecoin (LTC): Lancée en 2011, c'est une version plus rapide et moins coûteuse du Bitcoin.
+
+Types de Crypto
+
+Les cryptomonnaies se divisent en plusieurs types en fonction de leur utilité et de leur technologie sous-jacente. Voici les principales catégories :
+
+1.	Cryptomonnaies de paiement :
+o	Le Bitcoin (BTC), créé en 2009, est la première cryptomonnaie et est souvent utilisé comme une réserve de valeur ou pour des paiements décentralisés sans intermédiaire (BitDegree).
+D’autres monnaies comme Litecoin (LTC) ou Bitcoin Cash (BCH) fonctionnent également comme des alternatives à Bitcoin, avec des objectifs similaires de transactions rapides et à faible coût
+(Best Bank)(BitDegree).
+
+2.	Altcoins :
+o	Le terme "Altcoin" regroupe toutes les cryptomonnaies alternatives à Bitcoin. Cela inclut des projets comme Ethereum (ETH), qui a introduit la possibilité de créer des contrats intelligents et des applications décentralisées (dApps). Ethereum a été suivi par des cryptos comme Cardano (ADA) et Solana (SOL) (Best Bank)(Kraken).
+3.	Stablecoins :
+o	Les stablecoins sont des cryptomonnaies qui maintiennent une valeur stable en étant adossées à des actifs réels, généralement une monnaie fiat comme le dollar américain. Des exemples incluent Tether (USDT) et USD Coin (USDC). Leur objectif est de minimiser la volatilité courante des cryptomonnaies(Best Bank)(Kraken).
+4.	Cryptomonnaies d’infrastructure :
+o	Ces cryptomonnaies visent à améliorer les capacités des réseaux blockchain. Par exemple, Polkadot (DOT) et Cosmos (ATOM) se concentrent sur l’interopérabilité entre différentes blockchains, tandis que Polygon (MATIC) et Solana (SOL) sont connues pour leur rapidité et leurs frais réduits (Kraken).
+5.	Cryptomonnaies financières (DeFi) :
+Ces cryptos sont utilisées dans des plateformes de finance décentralisée (DeFi), permettant le prêt, l'emprunt et la gestion d'actifs sans intermédiaire. Par exemple, Aave (AAVE) et Maker (MKR) sont des plateformes DeFi qui utilisent leur propre jeton natif pour les transactions financières et la gouvernance (Kraken)(Best Bank).
+6.	Tokens non fongibles (NFTs) :
+Les NFTs sont des actifs numériques uniques comme des œuvres d'art, de la musique ou des vidéos, qui utilisent la blockchain pour certifier leur propriété et leur authenticité
+(BitDegree).
+Ces différents types de cryptomonnaies illustrent la diversité de l’écosystème crypto, où chaque type a un rôle particulier en fonction de ses caractéristiques technologiques ou de son utilité dans l’économie numérique.
+
+
