@@ -5,7 +5,7 @@
 :::2. 
 :::3. 
 ;Fonctionnement des Cryptos
-::1.
+::1.Processus de minage
 :::2.
 ;Types de Crypto
 ::1.
