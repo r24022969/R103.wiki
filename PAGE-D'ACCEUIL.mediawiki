@@ -17,8 +17,9 @@
 ::::::5. Cryptomonnaies financières (DeFi)
 :::::::6. Tokens non fongibles (NFTs)
 ;Utilisation de la crypto
-::1.Adoption et utilisation
-:::2.
+::1. Adoption et utilisation
+:::2. Investissement et spéculation
+::::3.
 ;Avantages et Inconvenients
 ::1.
 :::2.
