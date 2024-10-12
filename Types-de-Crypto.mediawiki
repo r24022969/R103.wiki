@@ -1,35 +1,40 @@
-Types de Crypto
+Types de crypto
 
-Il existe plein de cryptomonnaies, et chacune a ses propres particularités. Voici quelques exemples parmi les plus connues :
+Il existe beaucoup de cryptomonnaies et chacune d’entre elles possède ses propres caractéristiques. Certains des les plus populaires comprennent :
 
-    Bitcoin (BTC) : C'est la première et la plus célèbre des cryptomonnaies. Créée en 2009, elle est souvent utilisée pour stocker de la valeur ou pour faire des paiements internationaux.
+* Bitcoin : la première cryptomonnaie et la plus connue. Créée en 2009, cette derniere est souvent considérée comme un dépôt de valeur ou un paiement international.
 
-    Ethereum (ETH) : C'est une plateforme où on peut créer des "smart contracts", qui sont des programmes qui s'exécutent automatiquement sans risque de fraude ni besoin d'intermédiaires.
+* Ethereum : une plate-forme sur laquelle il est possible d’ écrire des smart contracts : ce sont des lignes de code qui s’ exécutent automatiquement et de facon sure, et sans qu’il y ait besoin d’ intermédiaire qui puisse tricher.
 
-    Ripple (XRP) : Conçue pour améliorer les paiements internationaux, Ripple est rapide et coûte moins cher en frais de transaction.
+* Ripple : Une autre cryptomonnaie conçue pour améliorer les paiements internationaux. Il est plus rapide que Bitcoin et les frais sont moins chers que dans le BTC.
 
-  Litecoin (LTC): Lancée en 2011, c'est une version plus rapide et moins coûteuse du Bitcoin.
+* Litecoin : une cryptomonnaie officiellement lancée en 2011. C ‘est une copie accélérée et plus accessible de Bitcoin.
+Types de cryptos
 
-Types de Crypto
+Les cryptomonnaies ont plusieurs types en fonction de leur utilité et de leur technologie sous-jacente. Les principales catégories incluent :
 
-Les cryptomonnaies se divisent en plusieurs types en fonction de leur utilité et de leur technologie sous-jacente. Voici les principales catégories :
+• Cryptomonnaies de paiement: c’est-à-dire le Bitcoin qui est créé en 2009. Souvent considérée comme une réserve de valeur, il est utilisé pour des paiements décentralisés sans intermédiaire. D’autres monnaies comme Litecoin ou
 
-1.	Cryptomonnaies de paiement :
-o	Le Bitcoin (BTC), créé en 2009, est la première cryptomonnaie et est souvent utilisé comme une réserve de valeur ou pour des paiements décentralisés sans intermédiaire (BitDegree).
-D’autres monnaies comme Litecoin (LTC) ou Bitcoin Cash (BCH) fonctionnent également comme des alternatives à Bitcoin, avec des objectifs similaires de transactions rapides et à faible coût
-(Best Bank)(BitDegree).
+Bitcoin Cash fonctionnent également comme alternatives à Bitcoin. Leur objectif est similaire aux transactions rapides de Bitcoins à moindre coût.[https://fr.bitdegree.org/crypto/tutos/types-de-crypto-monnaies (Bitdegree)],[https://n26.com/fr-fr/blog/les-differentes-crypto-monnaies (N26)]
 
 2.	Altcoins :
-o	Le terme "Altcoin" regroupe toutes les cryptomonnaies alternatives à Bitcoin. Cela inclut des projets comme Ethereum (ETH), qui a introduit la possibilité de créer des contrats intelligents et des applications décentralisées (dApps). Ethereum a été suivi par des cryptos comme Cardano (ADA) et Solana (SOL) (Best Bank)(Kraken).
-3.	Stablecoins :
-o	Les stablecoins sont des cryptomonnaies qui maintiennent une valeur stable en étant adossées à des actifs réels, généralement une monnaie fiat comme le dollar américain. Des exemples incluent Tether (USDT) et USD Coin (USDC). Leur objectif est de minimiser la volatilité courante des cryptomonnaies(Best Bank)(Kraken).
+Le terme Altcoin est utilisé pour désigner toutes les cryptomonnaies autres que Bitcoin. Parmi elles, Ethereum, un concurrent qui a commencé à permettre la création de contrats indépendants et de dApps. Puis, des projets similaires tels que Cardano ou Solana ont suivi.[https://www.kraken.com/fr/learn/types-of-cryptocurrency (Kraken)], [https://n26.com/fr-fr/blog/les-differentes-crypto-monnaies (N26)]
+
+3. Les stablecoins :
+
+* les stablecoins sont des cryptomonnaies qui maintiennent un taux fixe en étant liées à des actifs réels, en général à une devise fiduciaire comme le dollar américain. Les stablecoins sont liés à la valeur de la devise fiduciaire en un pour un ou bien suivant un mécanisme similaire.Exemple de cryptomonnaies;
+
+** Tether et USDC Coin en dollars*** Éléments de base de la banque*** [https://www.kraken.com/fr/learn/types-of-cryptocurrency (Kraken)], [https://n26.com/fr-fr/blog/les-differentes-crypto-monnaies (N26)]
+
 4.	Cryptomonnaies d’infrastructure :
-o	Ces cryptomonnaies visent à améliorer les capacités des réseaux blockchain. Par exemple, Polkadot (DOT) et Cosmos (ATOM) se concentrent sur l’interopérabilité entre différentes blockchains, tandis que Polygon (MATIC) et Solana (SOL) sont connues pour leur rapidité et leurs frais réduits (Kraken).
+Ces cryptomonnaies visent à améliorer les capacités des réseaux blockchain. Polkadot et Cosmos sont impliqués dans l’interopérabilité entre différentes blockchains tandis que Polygon et Solana sont experts en rapidité et en qualité moindre tarif frais .[https://www.kraken.com/fr/learn/types-of-cryptocurrency (Kraken)]
+
 5.	Cryptomonnaies financières (DeFi) :
-Ces cryptos sont utilisées dans des plateformes de finance décentralisée (DeFi), permettant le prêt, l'emprunt et la gestion d'actifs sans intermédiaire. Par exemple, Aave (AAVE) et Maker (MKR) sont des plateformes DeFi qui utilisent leur propre jeton natif pour les transactions financières et la gouvernance (Kraken)(Best Bank).
+ce sont celles utilisées dans les plateformes de finance décentralisée (DeFi) qui permet le prêt, l’emprunt et la gestion d’actifs sans passer par un intermédiaire. Aave (AAVE) et Maker (MKR), sont des exemples de plateformes de DeFi qui ont un jeton natif utilisé pour les transactions financières et la gouvernance.[https://www.kraken.com/fr/learn/types-of-cryptocurrency (Kraken)], [https://n26.com/fr-fr/blog/les-differentes-crypto-monnaies (N26)]
+
 6.	Tokens non fongibles (NFTs) :
-Les NFTs sont des actifs numériques uniques comme des œuvres d'art, de la musique ou des vidéos, qui utilisent la blockchain pour certifier leur propriété et leur authenticité
-(BitDegree).
-Ces différents types de cryptomonnaies illustrent la diversité de l’écosystème crypto, où chaque type a un rôle particulier en fonction de ses caractéristiques technologiques ou de son utilité dans l’économie numérique.
+ Les NFTs sont des actifs numériques originaux tels des images, de la musique et des vidéos qui assurent la propriété et l’authenticité des objets en utilisant la blockchain comme maintenant leurs informations sur la chaîne [https://fr.bitdegree.org/crypto/tutos/types-de-crypto-monnaies (BitDegree)]
+
+ Cette liste montre que les différentes cryptomonnaies ont des buts différents ayant pour base l’utilité de leurs technologies et de leur rôle dans l’économie numérique.
 
 
