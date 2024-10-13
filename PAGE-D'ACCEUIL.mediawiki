@@ -1,8 +1,8 @@
 == Cryptomonnaie ==
 === Histoire ===
 ;Présentation des cryptomonnaies
-[[Histoire|1.     Histoire]]
-:::2. Dates 
+::[[Histoire|1.     Histoire]]
+:::[[Histoire|2. Dates]]
 ::::3. Evolution
 ;Fonctionnement des Cryptos
 ::1. Processus de minage
