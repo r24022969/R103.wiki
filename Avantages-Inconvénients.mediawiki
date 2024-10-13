@@ -42,3 +42,5 @@ Inconvénients des cryptomonnaies :
 5.	Adoption limitée et problèmes de scalabilité : malgré une adoption croissante, les cryptomonnaies ne sont pas encore largement acceptées comme un mode de paiement standard. De plus, la technologie blockchain souffre de capacités limitées, ce qui peut ralentir le transfert si le système est surchargé [https://n26.com/fr-fr/blog/cryptomonnaie-avantages-inconvenients (N26)],[https://bitcoinmatin.fr/quest-ce-quune-crypto-monnaie/avantages-et-inconvenients-des-cryptomonnaies/ (BitcoinMatin)]
 
 En résumé, les cryptomonnaies offrent des perspectives de rendement élevées, un niveau de sécurité et de vitesse élevé. en même temps, les cryptomonnaies comportent des risques importants de volatilité, d’absence de régulation et de consommation d’énergie. vous devez analyser minutieusement les aspects de ce marché avant d’investir.
+
+<img src="https://tradersunion.com/uploads/articles/24284/les-signaux-cryptographiques-en-valent-ils-la-peine-avantages-et-inconvenients.png" />
