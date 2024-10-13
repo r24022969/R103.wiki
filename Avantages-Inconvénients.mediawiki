@@ -43,4 +43,4 @@ Inconvénients des cryptomonnaies :
 
 En résumé, les cryptomonnaies offrent des perspectives de rendement élevées, un niveau de sécurité et de vitesse élevé. en même temps, les cryptomonnaies comportent des risques importants de volatilité, d’absence de régulation et de consommation d’énergie. vous devez analyser minutieusement les aspects de ce marché avant d’investir.
 
-<img src="https://tradersunion.com/uploads/articles/24284/les-signaux-cryptographiques-en-valent-ils-la-peine-avantages-et-inconvenients.png" />
+:::::::::::::::::::::::<img src="https://tradersunion.com/uploads/articles/24284/les-signaux-cryptographiques-en-valent-ils-la-peine-avantages-et-inconvenients.png" />
