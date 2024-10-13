@@ -2,8 +2,10 @@
 
 ;Avantages des cryptomonnaies :
 
-
-Les transactions rapides et internationales : les cryptomonnaies permettent des échanges sans frontière et à des vitesses élevées. Ceci est particulièrement pertinent pour les entreprises ou les particuliers qui cherchent à conduire des affaires à l’international. Elles éliminent les conversions de devises et les frais de transactions élevés provenant des systèmes bancaires classiques . [https://www.net-investissement.fr/placement/guides/cryptomonnaies/crypto-monnaie-dossier-complet-avantages-inconvenients-risques-nos-conseils-3208.html (Net-Investissement)],[https://bitcoinmatin.fr/quest-ce-quune-crypto-monnaie/avantages-et-inconvenients-des-cryptomonnaies/ (BitcoinMatin)]
+:
+- Les transactions rapides et internationales 
+: 
+Les cryptomonnaies permettent des échanges sans frontière et à des vitesses élevées. Ceci est particulièrement pertinent pour les entreprises ou les particuliers qui cherchent à conduire des affaires à l’international. Elles éliminent les conversions de devises et les frais de transactions élevés provenant des systèmes bancaires classiques . [https://www.net-investissement.fr/placement/guides/cryptomonnaies/crypto-monnaie-dossier-complet-avantages-inconvenients-risques-nos-conseils-3208.html (Net-Investissement)],[https://bitcoinmatin.fr/quest-ce-quune-crypto-monnaie/avantages-et-inconvenients-des-cryptomonnaies/ (BitcoinMatin)]
 
 
 - La diversité de portefeuille
