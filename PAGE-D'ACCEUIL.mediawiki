@@ -27,7 +27,7 @@
 ::::::c. Sécurité et transparence 
 :::::::d. Potentiel de rendement élevé 
 ::::::::e. Autonomie financière
-:::2. Inconvenient : 
+:::2. Inconvenients : 
 ::::a.Volatilité importante
 :::::b. Risque de sécurité
 ::::::c. Impact environnemental
