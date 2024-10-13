@@ -33,8 +33,9 @@ Ces cryptomonnaies visent à améliorer les capacités des réseaux blockchain. 
 ce sont celles utilisées dans les plateformes de finance décentralisée (DeFi) qui permet le prêt, l’emprunt et la gestion d’actifs sans passer par un intermédiaire. Aave (AAVE) et Maker (MKR), sont des exemples de plateformes de DeFi qui ont un jeton natif utilisé pour les transactions financières et la gouvernance.[https://www.kraken.com/fr/learn/types-of-cryptocurrency (Kraken)], [https://n26.com/fr-fr/blog/les-differentes-crypto-monnaies (N26)]
 
 6.	Tokens non fongibles (NFTs) :
- Les NFTs sont des actifs numériques originaux tels des images, de la musique et des vidéos qui assurent la propriété et l’authenticité des objets en utilisant la blockchain comme maintenant leurs informations sur la chaîne [https://fr.bitdegree.org/crypto/tutos/types-de-crypto-monnaies (BitDegree)]
 
- Cette liste montre que les différentes cryptomonnaies ont des buts différents ayant pour base l’utilité de leurs technologies et de leur rôle dans l’économie numérique.
+::Les NFTs sont des actifs numériques originaux tels des images, de la musique et des vidéos qui assurent la propriété et l’authenticité des objets en utilisant la blockchain comme maintenant leurs informations sur la chaîne [https://fr.bitdegree.org/crypto/tutos/types-de-crypto-monnaies (BitDegree)]
+
+::Cette liste montre que les différentes cryptomonnaies ont des buts différents ayant pour base l’utilité de leurs technologies et de leur rôle dans l’économie numérique.
 
 <img src="https://getgoldenvisa.com/wp-content/uploads/2022/04/types-of-crypto.jpg" />
