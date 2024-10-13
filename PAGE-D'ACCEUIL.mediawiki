@@ -28,6 +28,11 @@
 :::::::d. Potentiel de rendement élevé 
 ::::::::e. Autonomie financière
 :::2. Inconvenient : 
+::::a.Volatilité importante
+:::::b. Risque de sécurité
+::::::c. Impact environnemental
+:::::::d. Absence de régulation
+::::::::e. Adoption limitée et problèmes de scalabilité 
 
 
 
