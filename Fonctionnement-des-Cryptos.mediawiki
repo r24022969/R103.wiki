@@ -19,4 +19,4 @@ Avantages et défis
 
 En outre, les cryptomonnaies permettent des transactions rapides et peu coûteuses dans le monde entier sans l’intermédiation des banques. D’autre part, cependant, elles sont associées à des risques tels que le volatilité des cours, l’utilisation potentielle à des fins illégales et l’impact négatif sur l’environnement dû au minage lorsque du matériel oblige électronique consommateur pour fournir de l’électricité.. Pour de plus amples informations, vous pouvez consulter des articles spéciaux sur le sujet, tels que Coin Academy ou Blockchain France. [https://www.edcparis.edu/fr/blog/la-cryptomonnaie-cest-quoi-et-comment-fonctionne-t-elle (EDC Paris)]
 
-<img src=https://blog.sportheroes.com/hs-fs/hubfs/sche%CC%81ma%20blockchain.png?width=791&name=sche%CC%81ma%20blockchain.png />
+<img src="https://blog.sportheroes.com/hs-fs/hubfs/sche%CC%81ma%20blockchain.png?width=791&name=sche%CC%81ma%20blockchain.png" />
