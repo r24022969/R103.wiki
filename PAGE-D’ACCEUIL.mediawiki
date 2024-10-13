@@ -1,0 +1,40 @@
+== Cryptomonnaie ==
+
+;Présentation des cryptomonnaies
+::[[Histoire|1. Histoire]]
+:::[[Histoire|2. Dates]]
+::::[[Histoire|3. Evolution]]
+;Fonctionnement des Cryptomonnaies
+::[[Fonctionnement des Cryptomonnaies|1. Processus de minage]]
+:::[[Fonctionnement des Cryptomonnaies|2. Sécurité des transactions]]
+::::[[Fonctionnement des Cryptomonnaies|3. Avantages et défis]]
+::
+;Types de Cryptomonnaies
+::[[Types de Cryptomonnaies|1. Cryptomonnaies de paiement]]
+:::[[Types de Cryptomonnaies|2. Altcoins]]
+::::[[Types de Cryptomonnaies|3. Les stablecoins]]
+:::::[[Types de Cryptomonnaies|4. Cryptomonnaies d’infrastructure]]
+::::::[[Types de Cryptomonnaies|5. Cryptomonnaies financières (DeFi)]]
+:::::::[[Types de Cryptomonnaies|6. Tokens non fongibles (NFTs)]]
+;Utilisations des cryptomonnaies
+::[[Utilisations des cryptomonnaies|1. Adoption et utilisation]]
+:::[[Utilisations des cryptomonnaies|2. Investissement et spéculation]]
+::::[[Utilisations des cryptomonnaies|3. Enjeux réglementaires et environnementaux]]
+;Avantages et Inconvenients
+::[[Avantages et Inconvenients|1. Avantages]]
+::::[[Avantages et Inconvenients|a. Les transactions rapides et internationales]]
+:::::[[Avantages et Inconvenients|b. La diversité de portefeuille]]
+::::::[[Avantages et Inconvenients|c. Sécurité et transparence]]
+:::::::[[Avantages et Inconvenients|d. Potentiel de rendement élevé]]
+::::::::[[Avantages et Inconvenients|e. Autonomie financière]]
+:::[[Avantages et Inconvenients|2. Inconvenients]]
+::::[[Avantages et Inconvenients|a.Volatilité importantee]]
+:::::[[Avantages et Inconvenients|b. Risque de sécurité]]
+::::::[[Avantages et Inconvenients|c. Impact environnemental]]
+:::::::[[Avantages et Inconvenients|d. Absence de régulation]]
+::::::::[[Avantages et Inconvenients|e. Adoption limitée et problèmes de scalabilité]]
+
+
+
+
+
