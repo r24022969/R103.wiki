@@ -1,25 +1,25 @@
 == Cryptomonnaie ==
 
 ;Présentation des cryptomonnaies
-::[[Histoire|1.     Histoire]]
+::[[Histoire|1. Histoire]]
 :::[[Histoire|2. Dates]]
-::::3. Evolution
+::::[[Histoire|3. Evolution]]
 ;Fonctionnement des Cryptos
-::1. Processus de minage
-:::2. Sécurité des transactions
-::::3. Avantages et défis
+::[[Fonctionnement des Cryptos|1. Processus de minage]]
+:::[[Fonctionnement des Cryptos|2. Sécurité des transactions]]
+::::[[Fonctionnement des Cryptos|3. Avantages et défis]]
 ::
 ;Types de Crypto
-::1. Cryptomonnaies de paiement
-:::2. Altcoins
-::::3. Les stablecoins
-:::::4. Cryptomonnaies d’infrastructure
-::::::5. Cryptomonnaies financières (DeFi)
-:::::::6. Tokens non fongibles (NFTs)
+::[[Types de Crypto|1. Cryptomonnaies de paiement]]
+:::[[Types de Crypto|2. Altcoins]]
+::::[[Types de Crypto|3. Les stablecoins]]
+:::::[[Types de Crypto|4. Cryptomonnaies d’infrastructure]]
+::::::[[Types de Crypto|5. Cryptomonnaies financières (DeFi)]]
+:::::::[[Types de Crypto|6. Tokens non fongibles (NFTs)]]
 ;Utilisation de la crypto
-::1. Adoption et utilisation
-:::2. Investissement et spéculation
-::::3. Enjeux réglementaires et environnementaux
+::[[Utilisation de la crypto|1. Adoption et utilisation]]
+:::[[Utilisation de la crypto|2. Investissement et spéculation]]
+::::[[Utilisation de la crypto|3. Enjeux réglementaires et environnementaux]]
 ;Avantages et Inconvenients
 ::1. Avantages : 
 ::::a. Les transactions rapides et internationales 
