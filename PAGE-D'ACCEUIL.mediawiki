@@ -21,8 +21,12 @@
 :::2. Investissement et spéculation
 ::::3. Enjeux réglementaires et environnementaux
 ;Avantages et Inconvenients
-::1.Avantages : Les transactions rapides et internationales , La diversité de portefeuille, Sécurité et transparence, Potentiel de rendement élevé, 
-                Autonomie financière
+::1. Avantages : 
+::::a. Les transactions rapides et internationales 
+:::::b. La diversité de portefeuille 
+::::::c. Sécurité et transparence 
+:::::::d. Potentiel de rendement élevé 
+::::::::e. Autonomie financière
 :::2. Inconvenient : 
 
 
