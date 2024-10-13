@@ -1,4 +1,4 @@
-;Fonctionnement cryptos
+;Fonctionnement cryptomonnaies
 
 Des cryptomonnaies, des devises numériques qui utilisent la cryptographie pour authentifier et sécuriser les transactions à l’aide de la technologie de la blockchain. Contrairement aux devises traditionnelles, les cryptomonnaies ne sont pas émises par une banque centrale ni réglementées par un gouvernement ou une agence d’État, elles sont, par conséquent, décentralisées. En fonctionnement La blockchain est le pignon maître des cryptomonnaies; elle est une sorte de grand livre numérique immuable et décentralisé. Lorsqu’une personne effectue une transaction, elle est placée dans un groupe, connu sous le nom de “bloc”. Une fois que le bloc a été créé, il est ajouté à une chaîne de blocs et devient une blockchain. Les transactions sont préalablement validées par un réseau d’ordinateurs, des “nœuds”, avant leur inscription, en garantissant autour du processus une haute visibilité et sécurité.
 :: 
