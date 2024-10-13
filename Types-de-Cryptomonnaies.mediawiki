@@ -3,7 +3,7 @@
 :
 - Cryptomonnaies de paiement
 :
-C’est-à-dire le Bitcoin qui est créé en 2009. Souvent considérée comme une réserve de valeur, il est utilisé pour des paiements décentralisés sans intermédiaire. D’autres monnaies comme Litecoin ou Bitcoin Cash fonctionnent également comme alternatives à Bitcoin. Leur objectif est similaire aux transactions rapides de Bitcoins à moindre coût.[https://fr.bitdegree.org/crypto/tutos/types-de-crypto-monnaies (Bitdegree)],[https://n26.com/fr-fr/blog/les-differentes-crypto-monnaies (N26)]
+On parle ici du Bitcoin. Souvent considérée comme une réserve de valeur, il est utilisé pour des paiements décentralisés sans intermédiaire. D’autres monnaies comme Litecoin ou Bitcoin Cash fonctionnent également comme alternatives à Bitcoin. Leur objectif est similaire aux transactions rapides de Bitcoins à moindre coût.[https://fr.bitdegree.org/crypto/tutos/types-de-crypto-monnaies (Bitdegree)],[https://n26.com/fr-fr/blog/les-differentes-crypto-monnaies (N26)]
 :
 - Altcoins 
 :
