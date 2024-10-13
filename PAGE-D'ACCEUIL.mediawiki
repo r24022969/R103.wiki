@@ -23,12 +23,12 @@
 ;Avantages et Inconvenients
 ::[[Avantages et Inconvenients|1. Avantages]]
 ::::[[Avantages et Inconvenients|a. Les transactions rapides et internationales]]
-:::::b. La diversité de portefeuille 
-::::::c. Sécurité et transparence 
-:::::::d. Potentiel de rendement élevé 
-::::::::e. Autonomie financière
+:::::[[Avantages et Inconvenients|b. La diversité de portefeuille]]
+::::::[[Avantages et Inconvenients|c. Sécurité et transparence]]
+:::::::[[Avantages et Inconvenients|d. Potentiel de rendement élevé]]
+::::::::[[Avantages et Inconvenients|e. Autonomie financière]]
 :::2. Inconvenients : 
-::::a.Volatilité importante
+::::[[Inconvenients|a.Volatilité importantee]]
 :::::b. Risque de sécurité
 ::::::c. Impact environnemental
 :::::::d. Absence de régulation
