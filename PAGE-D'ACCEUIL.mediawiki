@@ -16,13 +16,13 @@
 :::::[[Types de Crypto|4. Cryptomonnaies d’infrastructure]]
 ::::::[[Types de Crypto|5. Cryptomonnaies financières (DeFi)]]
 :::::::[[Types de Crypto|6. Tokens non fongibles (NFTs)]]
-;Utilisation de la crypto
-::[[Utilisation de la crypto|1. Adoption et utilisation]]
-:::[[Utilisation de la crypto|2. Investissement et spéculation]]
-::::[[Utilisation de la crypto|3. Enjeux réglementaires et environnementaux]]
+;Utilisations des cryptomonnaies
+::[[Utilisations des cryptomonnaies|1. Adoption et utilisation]]
+:::[[Utilisations des cryptomonnaies|2. Investissement et spéculation]]
+::::[[Utilisations des cryptomonnaies|3. Enjeux réglementaires et environnementaux]]
 ;Avantages et Inconvenients
-::1. Avantages : 
-::::a. Les transactions rapides et internationales 
+::[[Avantages et Inconvenients|1. Avantages]]
+::::[[Avantages et Inconvenients|a. Les transactions rapides et internationales]]
 :::::b. La diversité de portefeuille 
 ::::::c. Sécurité et transparence 
 :::::::d. Potentiel de rendement élevé 
