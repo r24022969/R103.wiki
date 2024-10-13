@@ -21,7 +21,7 @@ Exemple de cryptomonnaies: Tether et USDC Coin en dollars
 :
 :::::Ces cryptomonnaies visent à améliorer les capacités des réseaux blockchain. Polkadot et Cosmos sont impliqués dans l’interopérabilité entre différentes blockchains tandis que Polygon et Solana sont experts en rapidité et en qualité moindre tarif frais .[https://www.kraken.com/fr/learn/types-of-cryptocurrency (Kraken)]
 :
-* Cryptomonnaies financières (DeFi) 
+* Cryptomonnaies financières 
 :
 :::::Ce sont celles utilisées dans les plateformes de finance décentralisée (DeFi) qui permet le prêt, l’emprunt et la gestion d’actifs sans passer par un intermédiaire. Aave (AAVE) et Maker (MKR), sont des exemples de plateformes de DeFi qui ont un jeton natif utilisé pour les transactions financières et la gouvernance.[https://www.kraken.com/fr/learn/types-of-cryptocurrency (Kraken)], [https://n26.com/fr-fr/blog/les-differentes-crypto-monnaies (N26)]
 :
