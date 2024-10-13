@@ -4,18 +4,18 @@
 ::[[Histoire|1. Histoire]]
 :::[[Histoire|2. Dates]]
 ::::[[Histoire|3. Evolution]]
-;Fonctionnement des Cryptos
-::[[Fonctionnement des Cryptos|1. Processus de minage]]
-:::[[Fonctionnement des Cryptos|2. Sécurité des transactions]]
-::::[[Fonctionnement des Cryptos|3. Avantages et défis]]
+;Fonctionnement des Cryptomonnaies
+::[[Fonctionnement des Cryptomonnaies|1. Processus de minage]]
+:::[[Fonctionnement des Cryptomonnaies|2. Sécurité des transactions]]
+::::[[Fonctionnement des Cryptomonnaies|3. Avantages et défis]]
 ::
-;Types de Crypto
-::[[Types de Crypto|1. Cryptomonnaies de paiement]]
-:::[[Types de Crypto|2. Altcoins]]
-::::[[Types de Crypto|3. Les stablecoins]]
-:::::[[Types de Crypto|4. Cryptomonnaies d’infrastructure]]
-::::::[[Types de Crypto|5. Cryptomonnaies financières (DeFi)]]
-:::::::[[Types de Crypto|6. Tokens non fongibles (NFTs)]]
+;Types de Cryptomonnaies
+::[[Types de Cryptomonnaies|1. Cryptomonnaies de paiement]]
+:::[[Types de Cryptomonnaies|2. Altcoins]]
+::::[[Types de Cryptomonnaies|3. Les stablecoins]]
+:::::[[Types de Cryptomonnaies|4. Cryptomonnaies d’infrastructure]]
+::::::[[Types de Cryptomonnaies|5. Cryptomonnaies financières (DeFi)]]
+:::::::[[Types de Cryptomonnaies|6. Tokens non fongibles (NFTs)]]
 ;Utilisations des cryptomonnaies
 ::[[Utilisations des cryptomonnaies|1. Adoption et utilisation]]
 :::[[Utilisations des cryptomonnaies|2. Investissement et spéculation]]
