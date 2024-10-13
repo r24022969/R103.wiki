@@ -1,29 +1,19 @@
+== Utilisation de la crypto ==
 
-
-Ce que vous pouvez faire avec les cryptomonnaies
-
-Payer: de plus en plus de magasins en ligne les acceptent, ce qui vous permet d’acheter des choses ou d’envoyer de l’argent dans un autre pays. De nombreux Mexicains qui travaillent dans les États-Unis s’ils envoient de l’argent via Western Union ou des entreprises similaires, cela leur prend une partie importante. Certains peuvent même retirer jusqu’à 20 % de la somme envoyée. 
-
-Investir: certaines personnes pensent que certaines cryptomonnaies, telles que le Bitcoin, sont de bons investissements à long terme car elles prennent de la valeur. Les contrats intelligents; l’une des cryptomonnaies les plus courantes est Ethereum. Il propose la création de contrats qui s’exécutent automatiquement une fois que certaines conditions sont remplies.
-
-Les cryptomonnaies révolutionnent vraiment l’univers financier. Elles sont des solutions qui ne dépendent pas d’une banque qui sont claires et sécurisées. Même si elles sont un instrument toujours risqué, de plus en plus de personnes les utilisent et elles peuvent beaucoup apporter à l’innovation. Néanmoins, les gens devraient quand même en avoir peur et se protéger à cause des questions de sécurité et de réglementation provoquées par ce nouveau domaine.
-
-Utilisation de la crypto
-l’utilisation de la monnaie crypto en 2024 va augmenter également dans d’autres secteurs d’activité offrant des possibilités et des défis particuliers.
-
-Adoption et utilisation
-
+:
+- Adoption et utilisation
+:
 De nos jours, les cryptomonnaies, en particulier le Bitcoin, sont de plus en plus couramment utilisées comme moyen de paiement. À cette fin, ils sont utilisés par de nombreux acheteurs, notamment de petites et moyennes entreprises pour leurs coûts réduits et leur sécurité. Ces derniers peuvent également être utilisés pour réduire les coûts et le temps nécessaire pour transférer de l’argent d’un pays à l’autre, ce qui est crucial pour les pays en développement. En effet, la plupart des pays où l’inclusion financière est un problème ayant des coûts de transactions plus élevés envoient et reçoivent de l’argent des pays développés . Les pays ayant une monnaie nationale faible, objet d’inflation, les dépensent en actifs garant de leur propre stabilité. De plus, ils utilisent souvent des monnaie numériques pour ce faire. Business Attitude, Journal du Coin, Cointribune.
-
-Investissement et spéculation
-
+:
+- Investissement et spéculation
+:
 Le Bitcoin et d’autres cryptomonnaies sont à ce jour très populaires pour investisseurs individuels et institutionnels. Le premier ETF Bitcoin, ou fonds négociés en bourse, est approuvé en 2024, ce qui signifie que les institutions financières traditionnelles commencent à adopter l’investissement massif dans la principale cryptomonnaie. En même temps, certains investisseurs individuels parient sur la volatilité des marchés à court terme, tandis que d’autres tentent une stratégie à long terme ,.
-
-Enjeux réglementaires et environnementaux
-
+:
+- Enjeux réglementaires et environnementaux
+:
 Il y a des défis de réglementation dans l’industrie. Des réglementations sont mises en place pour équilibrer l’innovation avec la protection des utilisateurs ou prévenir les activités criminelles. Les réglementations renforceront la confiance dans le secteur en ajoutant une assurance supplémentaire sur les investissements avec une meilleure traçabilité des transactions. En outre, ils s’appuieront sur des solutions plus durables, les transactions basculant vers le Proof of Stake , consommant moins d’énergie par rapport à l’ancienne méthode, le Proof of Work, utilisée par des actifs comme les Bitcoins .
-
-Pour conclure, les cryptomonnaies en 2024 révolutionnent la finance et présentent une perspective d’avenir. Cependant, certains défis peuvent être soulignés, tels que la régulation, l’environnement, la volatilité du marché.
+:
+;Pour conclure, les cryptomonnaies en 2024 révolutionnent la finance et présentent une perspective d’avenir. Cependant, certains défis peuvent être soulignés, tels que la régulation, l’environnement, la volatilité du marché.
 
 <img src="https://institut-europia.eu/wp-content/uploads/2022/03/bannie%CC%80re-article-europia-cyberattaque-1-900x313.png" />
 
