@@ -20,19 +20,19 @@
 ::[[Utilisations des cryptomonnaies|1. Adoption et utilisation]]
 :::[[Utilisations des cryptomonnaies|2. Investissement et spéculation]]
 ::::[[Utilisations des cryptomonnaies|3. Enjeux réglementaires et environnementaux]]
-;Avantages et Inconvenients
-::[[Avantages et Inconvenients|1. Avantages]]
-::::[[Avantages et Inconvenients|a. Les transactions rapides et internationales]]
-:::::[[Avantages et Inconvenients|b. La diversité de portefeuille]]
-::::::[[Avantages et Inconvenients|c. Sécurité et transparence]]
-:::::::[[Avantages et Inconvenients|d. Potentiel de rendement élevé]]
-::::::::[[Avantages et Inconvenients|e. Autonomie financière]]
-:::[[Avantages et Inconvenients|2. Inconvenients]]
-::::[[Avantages et Inconvenients|a.Volatilité importantee]]
-:::::[[Avantages et Inconvenients|b. Risque de sécurité]]
-::::::[[Avantages et Inconvenients|c. Impact environnemental]]
-:::::::[[Avantages et Inconvenients|d. Absence de régulation]]
-::::::::[[Avantages et Inconvenients|e. Adoption limitée et problèmes de scalabilité]]
+;Avantages et Inconvénients
+::[[Avantages et Inconvénients|1. Avantages]]
+::::[[Avantages et Inconvénients|a. Les transactions rapides et internationales]]
+:::::[[Avantages et Inconvénients|b. La diversité de portefeuille]]
+::::::[[Avantages et Inconvénients|c. Sécurité et transparence]]
+:::::::[[Avantages et Inconvénients|d. Potentiel de rendement élevé]]
+::::::::[[Avantages et Inconvénients|e. Autonomie financière]]
+:::[[Avantages et Inconvénients|2. Inconvenients]]
+::::[[Avantages et Inconvénients|a.Volatilité importantee]]
+:::::[[Avantages et Inconvénients|b. Risque de sécurité]]
+::::::[[Avantages et Inconvénients|c. Impact environnemental]]
+:::::::[[Avantages et Inconvénients|d. Absence de régulation]]
+::::::::[[Avantages et Inconvénients|e. Adoption limitée et problèmes de scalabilité]]
 
 
 
