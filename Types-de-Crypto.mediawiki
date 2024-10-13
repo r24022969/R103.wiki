@@ -37,4 +37,4 @@ ce sont celles utilisées dans les plateformes de finance décentralisée (DeFi)
 
  Cette liste montre que les différentes cryptomonnaies ont des buts différents ayant pour base l’utilité de leurs technologies et de leur rôle dans l’économie numérique.
 
-<"https://getgoldenvisa.com/wp-content/uploads/2022/04/types-of-crypto.jpg" />
+<img src="https://getgoldenvisa.com/wp-content/uploads/2022/04/types-of-crypto.jpg" />
