@@ -27,12 +27,12 @@
 ::::::[[Avantages et Inconvenients|c. Sécurité et transparence]]
 :::::::[[Avantages et Inconvenients|d. Potentiel de rendement élevé]]
 ::::::::[[Avantages et Inconvenients|e. Autonomie financière]]
-:::2. Inconvenients : 
-::::[[Inconvenients|a.Volatilité importantee]]
-:::::b. Risque de sécurité
-::::::c. Impact environnemental
-:::::::d. Absence de régulation
-::::::::e. Adoption limitée et problèmes de scalabilité 
+:::[[Avantages et Inconvenients|2. Inconvenients]]
+::::[[Avantages et Inconvenients|a.Volatilité importantee]]
+:::::[[Avantages et Inconvenients|b. Risque de sécurité]]
+::::::[[Avantages et Inconvenients|c. Impact environnemental]]
+:::::::[[Avantages et Inconvenients|d. Absence de régulation]]
+::::::::[[Avantages et Inconvenients|e. Adoption limitée et problèmes de scalabilité]]
 
 
 
