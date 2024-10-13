@@ -7,7 +7,7 @@ Des cryptomonnaies, des devises numériques qui utilisent la cryptographie pour 
 
 Le minage est le processus de validation des transactions et de production de nouvelles unités de cryptomonnaies. Les mineurs emploient des ordinateurs puissants pour résoudre des équations mathématiques complexes, et en échange de leur travail, ils reçoivent de la cryptomonnaie. De cette manière, la redondance intégrale du réseau est garantie, et des fraudes sont ainsi prévenues tout en rendant les transactions irréversibles. [https://www.kaspersky.fr/resource-center/definitions/what-is-cryptocurrency (Kaspersky)], [https://www.edcparis.edu/fr/blog/la-cryptomonnaie-cest-quoi-et-comment-fonctionne-t-elle (EDC Paris)]
 
-:::::::::::::::::::::<img src="https://blog.sportheroes.com/hs-fs/hubfs/sche%CC%81ma%20blockchain.png?width=791&name=sche%CC%81ma%20blockchain.png" />
+::::::::::::::<img src="https://blog.sportheroes.com/hs-fs/hubfs/sche%CC%81ma%20blockchain.png?width=791&name=sche%CC%81ma%20blockchain.png" />
 
 * Sécurité des transactions
 
